@@ -1,0 +1,38 @@
+Clipo — Clipboard History for Windows
+Version 1.2.0
+https://github.com/kentaai/clipo
+
+MIT License
+
+Copyright (c) 2026 kentaai
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+—————————————————————————————————————————————
+
+Privacy
+Clipo keeps your clipboard history only on this computer, in the
+%APPDATA%\Clipo folder, unencrypted. The program never connects to the
+internet and does not send any data anywhere. Items that password managers
+mark as "do not keep in history" are not recorded.
+
+Third-party components
+Clipo contains no third-party code. It relies on components that ship with
+Windows and are not distributed with Clipo: Microsoft .NET Framework 4.x and
+the Segoe MDL2 Assets font. Their use is governed by the Windows license.
